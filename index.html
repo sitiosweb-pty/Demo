@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b18">
+  <title>[Nombre] | Calidad y confianza</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #f8faf8;
+      color: #17251f;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(10,25,20,.92), rgba(10,25,20,.38)),
+        url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=2000&q=85');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .glass {
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(12px);
+    }
+
+    .product-card {
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,.08);
+    }
+
+    .accent {
+      color: #b58b51;
+    }
+
+    .accent-bg {
+      background: #b58b51;
+    }
+
+    .gallery-img {
+      transition: transform .5s ease;
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.04);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 glass border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+
+      <a href="#" class="text-xl font-bold tracking-wide">
+        [Nombre]<span class="accent">.</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-600">
+        <a href="#nosotros" class="hover:text-amber-700">Nosotros</a>
+        <a href="#servicios" class="hover:text-amber-700">Servicios</a>
+        <a href="#galeria" class="hover:text-amber-700">Galería</a>
+        <a href="#contacto" class="hover:text-amber-700">Contacto</a>
+      </div>
+
+      <a href="#contacto"
+         class="accent-bg text-white px-4 py-2.5 rounded-full text-sm font-bold hover:opacity-90 transition">
+        <i data-lucide="message-circle" class="inline w-4 h-4 mr-1"></i>
+        WhatsApp
+      </a>
+
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <header class="hero min-h-[650px] md:min-h-[720px] flex items-center">
+    <div class="max-w-7xl mx-auto px-6 py-24 w-full">
+
+      <div class="max-w-2xl">
+
+        <span class="text-amber-300 uppercase tracking-[.25em] text-xs font-bold">
+          Bienvenido a [Nombre]
+        </span>
+
+        <h1 class="text-white text-5xl md:text-7xl leading-tight mt-6 mb-7">
+          Calidad que se nota. Experiencia que se recuerda.
+        </h1>
+
+        <p class="text-gray-200 text-lg md:text-xl leading-relaxed max-w-xl mb-9">
+          [Descripción del negocio. Explica aquí qué hacen,
+          qué ofrecen y qué hace especial su propuesta.]
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+
+          <a href="#contacto"
+             class="accent-bg text-white px-7 py-4 rounded-full font-bold hover:brightness-110 transition">
+            Contáctanos por WhatsApp
+            <i data-lucide="arrow-up-right" class="inline w-5 h-5 ml-2"></i>
+          </a>
+
+          <a href="#servicios"
+             class="border border-white/50 text-white px-7 py-4 rounded-full font-semibold hover:bg-white hover:text-gray-900 transition">
+            Ver servicios
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="accent uppercase tracking-widest text-xs font-bold">
+          Nuestra diferencia
+        </span>
+
+        <h2 class="text-4xl md:text-5xl mt-4 mb-5">
+          ¿Por qué elegirnos?
+        </h2>
+
+        <p class="text-gray-500 leading-relaxed">
+          [Una breve introducción sobre la calidad y atención
+          que caracteriza al negocio.]
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+
+        <div class="bg-white p-9 rounded-2xl border border-gray-100 shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 flex items-center justify-center mb-6">
+            <i data-lucide="clock" class="w-7 h-7 accent"></i>
+          </div>
+          <h3 class="text-2xl mb-3">Atención personalizada</h3>
+          <p class="text-gray-500 leading-relaxed">
+            [Descripción del tipo de atención que ofrece el negocio.]
+          </p>
+        </div>
+
+        <div class="bg-white p-9 rounded-2xl border border-gray-100 shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 flex items-center justify-center mb-6">
+            <i data-lucide="award" class="w-7 h-7 accent"></i>
+          </div>
+          <h3 class="text-2xl mb-3">Calidad y compromiso</h3>
+          <p class="text-gray-500 leading-relaxed">
+            [Descripción de la calidad de sus productos o servicios.]
+          </p>
+        </div>
+
+        <div class="bg-white p-9 rounded-2xl border border-gray-100 shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 flex items-center justify-center mb-6">
+            <i data-lucide="heart-handshake" class="w-7 h-7 accent"></i>
+          </div>
+          <h3 class="text-2xl mb-3">Confianza</h3>
+          <p class="text-gray-500 leading-relaxed">
+            [Descripción de la experiencia y confianza que ofrece.]
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="py-24 px-6 bg-[#edf1ed]">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex flex-col md:flex-row justify-between md:items-end gap-5 mb-12">
+
+        <div>
+          <span class="accent uppercase tracking-widest text-xs font-bold">
+            Lo que ofrecemos
+          </span>
+          <h2 class="text-4xl md:text-5xl mt-4">
+            Nuestros servicios
+          </h2>
+        </div>
+
+        <p class="text-gray-500 max-w-md">
+          Conoce nuestra selección de productos y servicios.
+          Encuentra aquí toda nuestra oferta.
+        </p>
+
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <!-- Producto 1 -->
+        <article class="product-card bg-white rounded-2xl overflow-hidden shadow-sm">
+          <img
+            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+            class="w-full h-56 object-cover"
+            alt="Producto de ejemplo">
+
+          <div class="p-7">
+            <span class="text-xs uppercase tracking-widest accent font-bold">
+              Servicio / Producto
+            </span>
+            <h3 class="text-2xl mt-3 mb-3">[Producto 1]</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              [Descripción breve del producto o servicio.]
+            </p>
+            <div class="border-t border-gray-100 mt-6 pt-5 flex justify-between items-center">
+              <span class="text-sm text-gray-400">Precio</span>
+              <span class="font-bold text-xl">[PENDIENTE]</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="product-card bg-white rounded-2xl overflow-hidden shadow-sm">
+          <img
+            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+            class="w-full h-56 object-cover"
+            alt="Producto de ejemplo">
+
+          <div class="p-7">
+            <span class="text-xs uppercase tracking-widest accent font-bold">
+              Servicio / Producto
+            </span>
+            <h3 class="text-2xl mt-3 mb-3">[Producto 2]</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              [Descripción breve del producto o servicio.]
+            </p>
+            <div class="border-t border-gray-100 mt-6 pt-5 flex justify-between items-center">
+              <span class="text-sm text-gray-400">Precio</span>
+              <span class="font-bold text-xl">[PENDIENTE]</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="product-card bg-white rounded-2xl overflow-hidden shadow-sm">
+          <img
+            src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
+            class="w-full h-56 object-cover"
+            alt="Producto de ejemplo">
+
+          <div class="p-7">
+            <span class="text-xs uppercase tracking-widest accent font-bold">
+              Servicio / Producto
+            </span>
+            <h3 class="text-2xl mt-3 mb-3">[Producto 3]</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              [Descripción breve del producto o servicio.]
+            </p>
+            <div class="border-t border-gray-100 mt-6 pt-5 flex justify-between items-center">
+              <span class="text-sm text-gray-400">Precio</span>
+              <span class="font-bold text-xl">[PENDIENTE]</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- GALERÍA -->
+  <section id="galeria" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-12">
+        <span class="accent uppercase tracking-widest text-xs font-bold">
+          Nuestra esencia
+        </span>
+        <h2 class="text-4xl md:text-5xl mt-4">
+          Conoce nuestro mundo
+        </h2>
+        <p class="text-gray-500 mt-4">
+          Una mirada a nuestro trabajo y experiencia.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+
+        <div class="overflow-hidden rounded-2xl h-64 md:h-80">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80"
+               class="gallery-img w-full h-full object-cover" alt="Galería 1">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl h-64 md:h-80">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=80"
+               class="gallery-img w-full h-full object-cover" alt="Galería 2">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl h-64 md:h-80">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80"
+               class="gallery-img w-full h-full object-cover" alt="Galería 3">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl h-64 md:h-80">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"
+               class="gallery-img w-full h-full object-cover" alt="Galería 4">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-24 px-6 bg-[#101b18] text-white">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-14">
+        <span class="text-amber-300 uppercase tracking-widest text-xs font-bold">
+          Estamos para atenderte
+        </span>
+
+        <h2 class="text-4xl md:text-5xl mt-4 mb-5">
+          Visítanos o contáctanos
+        </h2>
+
+        <p class="text-gray-400 max-w-xl mx-auto">
+          Queremos ayudarte. Encuentra nuestra información
+          de contacto y ubicación.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Horarios -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-9">
+
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-xl bg-amber-400/10 flex items-center justify-center">
+              <i data-lucide="clock" class="accent w-6 h-6"></i>
+            </div>
+            <h3 class="text-2xl">Horarios</h3>
+          </div>
+
+          <div class="flex justify-between border-b border-white/10 py-4">
+            <span class="text-gray-400">Días de atención</span>
+            <span class="font-semibold">[PENDIENTE]</span>
+          </div>
+
+          <div class="flex justify-between py-4">
+            <span class="text-gray-400">Horario</span>
+            <span class="font-semibold">[PENDIENTE]</span>
+          </div>
+
+          <div class="mt-7 flex items-center gap-3 text-sm text-gray-400">
+            <i data-lucide="info" class="w-4 h-4 accent"></i>
+            Confirma la disponibilidad antes de visitarnos.
+          </div>
+
+        </div>
+
+
+        <!-- Ubicación -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-9">
+
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-xl bg-amber-400/10 flex items-center justify-center">
+              <i data-lucide="map-pin" class="accent w-6 h-6"></i>
+            </div>
+            <h3 class="text-2xl">Ubicación</h3>
+          </div>
+
+          <p class="text-gray-400 text-sm mb-3">
+            Encuéntranos en:
+          </p>
+
+          <p class="text-xl font-semibold mb-8">
+            [PENDIENTE: Dirección del local]
+          </p>
+
+          <a href="#"
+             class="inline-flex items-center gap-3 accent-bg text-white px-6 py-4 rounded-full font-bold hover:brightness-110 transition">
+            <i data-lucide="navigation" class="w-5 h-5"></i>
+            Ver ubicación en Google Maps
+          </a>
+
+          <p class="text-xs text-gray-500 mt-4">
+            Enlace de Google Maps: [PENDIENTE]
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- CTA FINAL -->
+      <div class="mt-14 text-center border-t border-white/10 pt-14">
+
+        <h3 class="text-3xl md:text-4xl mb-5">
+          ¿Tienes alguna consulta?
+        </h3>
+
+        <p class="text-gray-400 mb-8">
+          Escríbenos y estaremos encantados de atenderte.
+        </p>
+
+        <p class="text-amber-300 font-semibold">
+          WhatsApp: [PENDIENTE]
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0a120f] text-gray-500 px-6 py-8">
+
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+      <p class="text-white font-bold text-lg">
+        [Nombre]<span class="accent">.</span>
+      </p>
+
+      <p class="text-sm text-center">
+        © 2026 [Nombre]. Todos los derechos reservados.
+      </p>
+
+      <a href="#"
+         class="text-sm hover:text-white transition">
+        Volver arriba ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="#contacto"
+     aria-label="Contactar por WhatsApp"
+     class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center hover:scale-110 transition">
+
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+
+  </a>
+
+
+  <!-- ICONOS -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>
+
+```
